@@ -1,6 +1,6 @@
 local options = {
   formatters_by_ft = {
-    lua = { "stylua" },
+    -- lua = { "stylua" },
     python = { "isort", "black" },
     -- css = { "prettier" },
     -- html = { "prettier" },
@@ -23,11 +23,16 @@ local options = {
     },
   },
 
-  -- format_on_save = {
-  --   -- These options will be passed to conform.format()
-  --   timeout_ms = 500,
-  --   lsp_fallback = true,
-  -- },
+  format_on_save = function(bufnr)
+    if vim.bo[bufnr].filetype == "python" then
+      return
+    end
+
+    return {
+      timeout_ms = 500,
+      lsp_fallback = true,
+    }
+  end,
 }
 
 return options

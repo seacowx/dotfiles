@@ -1,0 +1,7 @@
+WRN 2026-02-18T11:34:30.630 ?.76179    server_start:199: Failed to start server: operation not permitted: /var/folders/nq/cb3827s949v61zmn_tkmz98c0000gn/T/nvim.seacow/WqumDX/nvim.76179.0
+WRN 2026-11-30T10:03:28.306 ?.21150    server_start:199: Failed to start server: operation not permitted: /var/folders/nq/cb3827s949v61zmn_tkmz98c0000gn/T/nvim.seacow/IkYaop/nvim.21150.0
+WRN 2026-11-30T10:04:18.621 ?.26321    server_start:199: Failed to start server: operation not permitted: /var/folders/nq/cb3827s949v61zmn_tkmz98c0000gn/T/nvim.seacow/0MoRjU/nvim.26321.0
+WRN 2026-11-30T10:07:01.657 ?.20713    server_start:199: Failed to start server: operation not permitted: /var/folders/nq/cb3827s949v61zmn_tkmz98c0000gn/T/nvim.seacow/2HQKD5/nvim.20713.0
+WRN 2026-11-30T15:55:16.369 ?.81286    server_start:199: Failed to start server: operation not permitted: /var/folders/nq/cb3827s949v61zmn_tkmz98c0000gn/T/nvim.seacow/emxbHE/nvim.81286.0
+WRN 2026-11-30T15:57:42.340 ?.89440    server_start:199: Failed to start server: operation not permitted: /var/folders/nq/cb3827s949v61zmn_tkmz98c0000gn/T/nvim.seacow/Am5ozz/nvim.89440.0
+WRN 2026-11-30T16:02:57.303 ?.99600    server_start:199: Failed to start server: operation not permitted: /var/folders/nq/cb3827s949v61zmn_tkmz98c0000gn/T/nvim.seacow/czhc3u/nvim.99600.0
